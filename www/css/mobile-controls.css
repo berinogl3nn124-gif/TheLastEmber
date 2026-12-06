@@ -1,0 +1,159 @@
+#le-mobile-controls {
+    --le-ui-accent: #e8ab57;
+    --le-ui-text: #f5f0e8;
+}
+
+#le-mobile-controls {
+    --le-control-size: clamp(38px, 11vw, 58px);
+    --le-control-gap: clamp(4px, 1.2vw, 8px);
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+#le-mobile-controls.is-visible {
+    display: block;
+}
+
+.le-control-cluster {
+    position: absolute;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    display: grid;
+    gap: var(--le-control-gap);
+    pointer-events: auto;
+}
+
+.le-dpad {
+    left: calc(10px + env(safe-area-inset-left, 0px));
+    grid-template-columns: repeat(3, var(--le-control-size));
+    grid-template-rows: repeat(3, var(--le-control-size));
+    grid-template-areas:
+        ". up ."
+        "left . right"
+        ". down .";
+}
+
+.le-arrow-up {
+    grid-area: up;
+}
+
+.le-arrow-left {
+    grid-area: left;
+}
+
+.le-arrow-right {
+    grid-area: right;
+}
+
+.le-arrow-down {
+    grid-area: down;
+}
+
+.le-actions {
+    right: calc(10px + env(safe-area-inset-right, 0px));
+    grid-template-columns: repeat(3, var(--le-control-size));
+    grid-auto-rows: var(--le-control-size);
+}
+
+.le-touch-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    width: var(--le-control-size);
+    height: var(--le-control-size);
+    padding: 2px;
+    border: 1px solid rgba(232, 171, 87, 0.42);
+    border-radius: 15px;
+    color: var(--le-ui-text);
+    background: linear-gradient(145deg, rgba(38, 34, 30, 0.94),
+        rgba(13, 18, 27, 0.92));
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    line-height: 1;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: none;
+}
+
+.le-touch-button span {
+    font-size: clamp(10px, 2.8vw, 14px);
+    letter-spacing: 0.02em;
+}
+
+.le-touch-button small {
+    color: rgba(245, 240, 232, 0.68);
+    font-size: clamp(6px, 1.8vw, 8px);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
+.le-arrow-button span {
+    font-size: clamp(22px, 7vw, 32px);
+    font-weight: 400;
+}
+
+.le-arrow-button small {
+    font-size: clamp(5px, 1.5vw, 7px);
+}
+
+.le-skill-button {
+    border-color: rgba(232, 171, 87, 0.58);
+    background: linear-gradient(145deg, rgba(112, 78, 42, 0.9),
+        rgba(37, 29, 24, 0.92));
+}
+
+.le-skill-button span {
+    font-size: clamp(18px, 5vw, 24px);
+}
+
+.le-attack-button {
+    border-color: rgba(255, 199, 115, 0.82);
+    background: linear-gradient(145deg, rgba(175, 111, 49, 0.96),
+        rgba(91, 52, 29, 0.94));
+}
+
+.le-heavy-button {
+    border-color: rgba(225, 118, 107, 0.68);
+    background: linear-gradient(145deg, rgba(123, 53, 49, 0.94),
+        rgba(52, 26, 31, 0.92));
+}
+
+.le-dodge-button {
+    border-color: rgba(132, 172, 217, 0.62);
+    background: linear-gradient(145deg, rgba(53, 67, 83, 0.94),
+        rgba(20, 29, 41, 0.92));
+}
+
+.le-menu-button {
+    border-color: rgba(232, 171, 87, 0.56);
+}
+
+.le-touch-button.is-pressed {
+    transform: translateY(2px) scale(0.94);
+    border-color: rgba(255, 231, 195, 0.88);
+    filter: brightness(1.25);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.38),
+        0 0 14px rgba(232, 171, 87, 0.38);
+}
+
+@media (max-height: 440px) {
+    #le-mobile-controls {
+        --le-control-size: clamp(32px, 10vh, 46px);
+        --le-control-gap: 4px;
+    }
+
+    .le-control-cluster {
+        bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+    }
+}

@@ -1,0 +1,5 @@
+[
+null,
+{"id":1,"battlerName":"Ling fight","characterIndex":0,"characterName":"Ling walk","classId":1,"equips":[1,1,2,3,0],"faceIndex":0,"faceName":"Ling","traits":[],"initialLevel":1,"maxLevel":99,"name":"Kael","nickname":"","note":"","profile":""},
+{"id":2,"battlerName":"Actor2_6","characterIndex":6,"characterName":"Actor2","classId":4,"equips":[0,0,0,0,0],"faceIndex":6,"faceName":"Actor2","traits":[],"initialLevel":1,"maxLevel":99,"name":"Lyra","nickname":"Forest Guide","note":"","profile":"A forest guide who joins the player to protect the Ember."}
+]

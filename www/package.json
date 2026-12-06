@@ -1,0 +1,12 @@
+{
+    "name": "the-last-ember",
+    "main": "index.html",
+    "js-flags": "--expose-gc",
+    "window": {
+        "title": "The Last Ember",
+        "toolbar": false,
+        "width": 816,
+        "height": 624,
+        "icon": "icon/icon.png"
+    }
+}

@@ -1,0 +1,74 @@
+THE LAST EMBER - RTP Asset Assignment Report
+
+Characters
+- Kael: img/characters/Actor1.png (RTP)
+- Aldric: img/characters/People1.png
+- Lyra follower: img/characters/Actor2.png (RTP, index 6)
+- The Hollow King: img/characters/Evil.png
+- Fallen Knight map sprite: img/characters/People3.png (index 5)
+- Royal Guards: img/characters/People3.png (indices 5 and 7)
+
+Faces
+- Kael: img/faces/Actor1.png (RTP)
+- Lyra: img/faces/Actor2.png (RTP, index 6)
+- Aldric: img/faces/People1.png
+- Hollow King: img/faces/Evil.png
+
+Enemies
+- Corrupted Rat: img/enemies/Rat.png
+- Corrupted Spider: img/enemies/Spider.png
+- Corrupted Swordsman: img/enemies/Swordsman.png
+- Royal Knight: img/enemies/General_m.png
+- Corrupted Wolf: img/enemies/Werewolf.png
+- Forest Guardian: img/enemies/Earthspirit.png
+- Iron Golem: img/enemies/Irongiant.png
+- Fallen Knight: img/enemies/Captain.png
+- Ember Dragon: img/enemies/Dragon.png
+- Hollow King: img/enemies/Darklord-final.png
+
+Tilesets
+- Prologue/Aldric's Workshop: Inside RTP set
+- Ashenwood: img/tilesets/Outside_A1.png through Outside_A5.png,
+  Outside_B.png, Outside_C.png
+- Whispering Forest: same Outside RTP set
+- Forgotten Mine: img/tilesets/Dungeon_A1.png, Dungeon_A2.png,
+  Dungeon_A4.png, Dungeon_A5.png, Dungeon_B.png, Dungeon_C.png
+- Fallen Kingdom: Outside RTP set
+- Ancient Forge: Inside RTP set
+- Dark Castle: Dungeon RTP set
+- Ending map: Dungeon RTP set
+
+Animations
+- Physical sword: img/animations/Slash.png
+- Heavy/blow: img/animations/Blow.png
+- Fire skill: img/animations/SlashFire.png
+- Enemy attacks: img/animations/Claw.png
+- Healing: img/animations/Recovery1.png
+- Boss telegraph: img/animations/Darkness5.png
+- Hit feedback: img/animations/Hit1.png
+- Death/collapse: img/animations/StateDeath.png
+
+Sound effects
+- Sword: audio/se/Sword1.ogg through Sword5.ogg
+- Slash: audio/se/Slash1.ogg through Slash5.ogg
+- Heavy: audio/se/Hammer.ogg
+- Dodge: audio/se/Evasion1.ogg, Evasion2.ogg
+- Damage: audio/se/Damage1.ogg through Damage5.ogg
+- Enemy: audio/se/Wolf.ogg, Monster1.ogg through Monster5.ogg
+- Loot: audio/se/Item1.ogg, Item3.ogg, Coin.ogg
+- Healing: audio/se/Heal1.ogg, Heal2.ogg
+- Boss: audio/se/Darkness5.ogg, Scream.ogg
+- Victory: audio/se/Fanfare1.ogg
+- Defeat: audio/se/Defeat1.ogg
+
+Music
+- Prologue/Aldric's Workshop: audio/bgm/Theme6.ogg
+- Town/Ashenwood: audio/bgm/Town1.ogg
+- Forest: audio/bgm/Field1.ogg
+- Mine: audio/bgm/Dungeon1.ogg
+- Fallen Kingdom: audio/bgm/Castle1.ogg
+- Ancient Forge and Ending: audio/bgm/Castle2.ogg
+- Dark Castle: audio/bgm/Dungeon3.ogg
+- Battle: audio/bgm/Battle2.ogg
+- Victory: audio/me/Victory1.ogg
+- Defeat: audio/me/Defeat1.ogg
